@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Local outputs
+artifacts/
+output/
+tmp/
+
+# Exported course files
+*.vtt
+*.srt
+*.txt
+metadata.json
+
+# Editors
+.vscode/
+.idea/
